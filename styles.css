@@ -1,0 +1,42 @@
+@charset "utf-8";
+/* CSS Document */
+
+body {
+font-family: Arial;
+background: #ffffff;
+color: #000000;
+margin: 0;
+padding: 0;
+}
+
+main {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+.menu ul {
+display: flex;
+list-style: none;
+background: black;
+padding: 10px;
+}
+.menu ul li a {
+color: white;
+padding: 10px;
+text-decoration: none;
+}
+.menu ul li a:hover {
+background: gray;
+}
+
+/* Carrusel */
+.carrusel {
+display: flex;
+overflow-x: scroll;
+}
+.carrusel img {
+width: 300px;
+margin-right: 20px;
+}
